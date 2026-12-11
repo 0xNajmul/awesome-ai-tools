@@ -273,6 +273,7 @@
 | Salesforce Einstein | https://salesforce.com/products/einstein | AI layer embedded in Salesforce CRM for predictive sales insights. |
 | Gong | https://gong.io | AI revenue intelligence platform that analyzes sales calls. |
 | Clari | https://clari.com | AI-powered revenue forecasting and pipeline management platform. |
+| FairValid MCP | https://fairvalid.com/help/mcp | Connects AI assistants to email verification and FairMatch contact search through a hosted MCP server; account required. |
 | Apollo.io | https://apollo.io | AI sales engagement and prospecting platform. |
 | Outreach | https://outreach.io | AI sales execution platform for managing outbound engagement. |
 
