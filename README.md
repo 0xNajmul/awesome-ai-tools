@@ -272,6 +272,7 @@
 |---|---|---|
 | Salesforce Einstein | https://salesforce.com/products/einstein | AI layer embedded in Salesforce CRM for predictive sales insights. |
 | Gong | https://gong.io | AI revenue intelligence platform that analyzes sales calls. |
+| Lead Scorer MCP | https://lead-scorer.com/mcp-server | Connects AI assistants to a B2B workspace for monitoring market activity, planning LinkedIn content, scoring leads, and tracking sales opportunities. |
 | Clari | https://clari.com | AI-powered revenue forecasting and pipeline management platform. |
 | Apollo.io | https://apollo.io | AI sales engagement and prospecting platform. |
 | Outreach | https://outreach.io | AI sales execution platform for managing outbound engagement. |
