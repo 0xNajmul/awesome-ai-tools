@@ -180,6 +180,7 @@
 | Boomy | https://boomy.com | AI tool that lets anyone create and publish original songs instantly. |
 | Loudly | https://loudly.com | AI music generation platform for creators and social media content. |
 | Mubert | https://mubert.com | AI-generated royalty-free music and soundtrack API. |
+| Producer MCP | https://docs.acedata.cloud/en/mcp/producer | Generate or extend a track, or separate vocals and accompaniment from an existing recording through a metered MCP service. |
 
 ## 8. AI Coding Assistants & Dev Tools
 
