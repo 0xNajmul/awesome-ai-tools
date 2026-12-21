@@ -352,6 +352,7 @@
 | Socratic by Google | https://socratic.org | AI homework helper that explains concepts step by step. |
 | Quizlet AI | https://quizlet.com | AI-powered study tools including flashcards and practice tests. |
 | Curipod | https://curipod.com | AI tool for generating interactive lesson slides for teachers. |
+| Lynote AI Study Agent | https://github.com/lynote-ai/ai-study-agent | Tutor skill with source-grounded study planning and permission-gated actions; own-material generation requires API keys. |
 
 ## 23. AI HR & Recruiting
 
