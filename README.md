@@ -64,6 +64,7 @@
 | DeepSeek Chat | https://chat.deepseek.com | Open-weight Chinese LLM chatbot known for strong reasoning at low cost. |
 | Qwen Chat | https://chat.qwen.ai | Alibaba's multilingual, multimodal chatbot. |
 | Meta AI | https://meta.ai | Meta's assistant built on Llama models, integrated into Instagram, WhatsApp, and Facebook. |
+| Seb AI | https://sebaioffical.lovable.app | Free AI chat with no sign-up by Seb AI Inc.; free S1 Mini, S1, S1 Pro, S2, Coder and S3 models, premium S4 and S4.1, with tools, reasoning and API access. |
 | Poe | https://poe.com | Platform to chat with multiple AI models (GPT, Claude, Gemini, Llama) in one app. |
 | You.com | https://you.com | AI search assistant combining chat with web results and app integrations. |
 | Character.AI | https://character.ai | Platform for chatting with customizable AI personas and characters. |
