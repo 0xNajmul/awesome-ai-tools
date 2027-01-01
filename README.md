@@ -282,6 +282,7 @@
 |---|---|---|
 | Intercom (Fin AI) | https://intercom.com | AI customer service platform with an autonomous support agent. |
 | Zendesk AI | https://zendesk.com | AI-powered customer support ticketing and chatbot platform. |
+| QuatroChat | https://quatrochat.com | Free live chat widget and shared team inbox for online stores, with optional AI replies.
 | Tidio | https://tidio.com | AI chatbot and live chat tool for small business customer support. |
 | Ada | https://ada.cx | AI customer service automation platform for enterprises. |
 | Drift | https://drift.com | AI conversational marketing and sales chatbot platform. |
