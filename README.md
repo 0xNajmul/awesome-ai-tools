@@ -127,6 +127,7 @@
 | Higgsfield | https://higgsfield.ai | AI platform for cinematic, dynamic AI video and image generation. |
 | HeyGen | https://heygen.com | AI avatar video generator for marketing, training, and localization. |
 | Pika | https://pika.art | AI video generation tool for short, stylized clips from text or images. |
+| GenPlenty | https://genplenty.com | Generates clips from a prompt or a still image and shows the estimated credit cost for the chosen model. |
 | Luma Dream Machine | https://lumalabs.ai/dream-machine | AI text-to-video and 3D generation tool by Luma Labs. |
 | Kling AI | https://klingai.com | Kuaishou's AI video generation model known for realistic motion. |
 | Descript | https://descript.com | AI video/podcast editor that lets you edit video by editing text. |
